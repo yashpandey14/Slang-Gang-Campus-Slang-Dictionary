@@ -2,8 +2,7 @@
 
 A command-line Python dictionary for campus and hostel slang. Search meanings,
 add your own terms, edit or delete entries, and view everything. Entries are
-saved to a JSON file. Built for the Campus Slang Dictionary task of the Ascent
-Labs Python Programming Internship.
+saved to a JSON file. 
 
 ## Features
 - Search for a term (case-insensitive) with "Did you mean...?" suggestions
